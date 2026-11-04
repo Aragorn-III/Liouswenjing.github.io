@@ -1,10 +1,108 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Liouswenjing's Homepage</title>
-</head>
-<body>
-    <h1>Welcome to Liouswenjing's Website!</h1>
-    <p>This is my personal homepage hosted on 
+<!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="theme-color" content="#f8f7f2">
+      <meta name="description" content="Academic homepage of Wenjing Liu. Explore research on colloidal self-assembly and monolayer WTe₂, education, and academic honors.">
+      <meta property="og:title" content="Wenjing Liu | Condensed Matter Physics">
+      <meta property="og:description" content="Academic homepage of Wenjing Liu. Explore research on colloidal self-assembly and monolayer WTe₂, education, and academic honors.">
+      <meta property="og:type" content="website">
+      <title>Wenjing Liu | Condensed Matter Physics</title>
+      <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+      <link rel="alternate" hreflang="en" href="./index.html">
+      <link rel="alternate" hreflang="zh-CN" href="./zh.html">
+      <link rel="preload" href="./assets/serif.woff" as="font" type="font/woff" crossorigin>
+      <link rel="stylesheet" href="./styles.css">
+      <script defer src="./site.js"></script>
+    </head>
+    <body id="top">
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="site-header">
+        <div class="shell header-inner">
+          <a class="brand" href="#top"><img src="./assets/mark.svg" width="35" height="35" alt=""><span>Wenjing Liu</span></a>
+          <nav class="navigation" aria-label="Main navigation"><a href="#research">Research</a>
+<a href="#background">Background</a>
+<a href="#contact">Contact</a></nav>
+          <nav class="languages" aria-label="Language"><a href="./index.html" lang="en" hreflang="en" data-lang-link aria-label="English" aria-current="page">EN</a>
+<a href="./zh.html" lang="zh-CN" hreflang="zh-CN" data-lang-link aria-label="简体中文">中文</a></nav>
+        </div>
+      </header>
+      <main id="main">
+        <section class="shell hero" aria-labelledby="name">
+          <div class="hero-copy">
+            <p class="kicker"><span class="accent-rule" aria-hidden="true"></span>Condensed matter physics</p>
+            <h1 id="name">Wenjing <em>Liu</em></h1>
+            <p class="hero-description">I study how colloids assemble in liquid crystals and how superconductivity emerges in monolayer WTe₂.</p>
+            <p class="affiliation">Undergraduate researcher at the University of Science and Technology of China.</p>
+            <div class="hero-actions">
+              <a class="button solid" href="#research">Explore research<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+              <a class="button secondary" href="#background"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5c-2.7-1.7-5.2-2-9-1v14c3.8-1 6.3-.7 9 1 2.7-1.7 5.2-2 9-1v-14c-3.8-1-6.3-.7-9 1Zm0 0v14"/></svg>Academic background</a>
+            </div>
+          </div>
+          <figure class="viewer" aria-label="Research illustrations" data-viewer>
+            <div class="visual"><img class="scene" data-scene src="./assets/nematic-field.webp" width="1120" height="800" alt="Curved lines of local liquid-crystal alignment bend around three colloidal particles." fetchpriority="high"><img class="scene" data-scene src="./assets/device-stack.svg" width="1120" height="800" alt="Exploded illustration of a monolayer between two gates, with insulating layers in between." hidden>
+              <div class="figure-label">Conceptual illustration</div>
+              <i class="register top-right" aria-hidden="true"></i><i class="register bottom-left" aria-hidden="true"></i>
+            </div>
+            <figcaption>
+              <div class="figure-info" aria-live="polite" aria-atomic="true">
+                <span class="figure-index" data-counter>01 / 02</span>
+                <span class="figure-title" data-figure-title data-first="Nematic director field" data-second="Dual-gated monolayer device">Nematic director field</span>
+              </div>
+              <div class="viewer-controls" hidden>
+                <button type="button" aria-label="Previous illustration" data-change="-1"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></button>
+                <button type="button" aria-label="Next illustration" data-change="1"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg></button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="shell section research" id="research" aria-labelledby="research-heading">
+          <div class="section-heading"><h2 id="research-heading">Research projects</h2></div>
+          <div class="projects">
+        <article class="project project-1">
+          <div class="project-art"><img src="./assets/colloids.svg" width="720" height="208" alt="" loading="lazy"></div>
+          <div class="project-body">
+            <div class="project-meta"><span class="field-label">Soft matter</span><span>Oct 2024–present</span></div>
+            <h3>Pattern-guided colloidal self-assembly</h3>
+            <p class="project-summary">How do surface patterns guide particles into place? I study how alternating splay and bend in a nematic liquid crystal shape the assembly of colloids.</p>
+            <p class="advisor"><span>Advisor</span> Prof. Chenhui Peng <span class="middle-dot">·</span> USTC</p>
+            <details><summary>Methods & findings<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path class="plus-h" d="M5 12h14"/><path class="plus-v" d="M12 5v14"/></svg></summary><ul><li>I investigated colloidal assembly experimentally using patterned surface anchoring.</li><li>Using Landau–de Gennes free-energy simulations, I mapped the energy distribution and local topology to locate the lowest-energy position of a single particle.</li><li>Elastic forces from the pattern act together with attraction or repulsion between particles to guide assembly.</li></ul></details>
+          </div>
+        </article>
+        <article class="project project-2">
+          <div class="project-art"><img src="./assets/dual-gate.svg" width="720" height="208" alt="" loading="lazy"></div>
+          <div class="project-body">
+            <div class="project-meta"><span class="field-label">Quantum materials</span><span>Sep 2025–present</span></div>
+            <h3>Quantum criticality in monolayer WTe₂</h3>
+            <p class="project-summary">How does superconductivity emerge as electron density changes? I fabricated a dual-gated monolayer WTe₂ device to investigate the critical density for superconductivity.</p>
+            <p class="advisor"><span>Advisor</span> Prof. Tiancheng Song <span class="middle-dot">·</span> UW–Madison</p>
+            <details><summary>Methods & findings<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path class="plus-h" d="M5 12h14"/><path class="plus-v" d="M12 5v14"/></svg></summary><ul><li>The two independently tunable gates allow me to vary carrier density in the monolayer and study the superconducting transition.</li><li>I am exploring whether a cavity stamp can reduce stress during assembly, with the goal of lowering the critical electron density and raising the transition temperature.</li></ul></details>
+          </div>
+        </article></div>
+        </section>
+        <section class="shell section background" id="background" aria-labelledby="background-heading">
+          <div class="section-heading"><h2 id="background-heading">Academic background</h2></div>
+          <div class="background-grid">
+            <section class="education"><h3>Education & experience</h3><ol class="education-list"><li class="school"><p class="date">Sep 2023 – Jun 2027 (expected)</p><h4>University of Science and Technology of China</h4><p>School of Physical Sciences · Condensed Matter Physics</p></li><li class="school"><p class="date">Started Jul 2026</p><h4>University of Wisconsin–Madison</h4><p>Summer research intern</p></li><li class="school"><p class="date">Jul 7–11, 2025</p><h4>The Hong Kong University of Science and Technology</h4><p>Summer camp participant</p></li></ol></section>
+            <div class="side-sections">
+              <section class="honors"><h3>Honors</h3><ul><li><span>National Scholarship</span><span class="date">Sep 2026</span></li><li><span>First Prize Scholarship</span><span class="date">Oct 2025 · Oct 2024</span></li></ul></section>
+              <section class="methods"><h3>Technical skills</h3>
+                <dl><div><dt>Experimental</dt><dd>Optical tweezers · Atomic force microscopy</dd></div>
+                <div><dt>Programming</dt><dd>C/C++ · Python</dd></div></dl>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer id="contact" class="contact">
+        <div class="shell contact-wrap">
+          <div class="contact-top">
+            <div><h2>Get in touch</h2><p>Wenjing Liu · School of Physical Sciences, USTC</p></div>
+            <div class="contact-links"><a class="contact-button" href="https://github.com/Aragorn-III">GitHub profile<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7.5 6H18v10.5"/></svg></a></div>
+          </div>
+          <div class="footer-base"><span>© Wenjing Liu</span><a href="#top">Back to top<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5m-6 6 6-6 6 6"/></svg></a></div>
+        </div>
+      </footer>
+    </body>
+    </html>
